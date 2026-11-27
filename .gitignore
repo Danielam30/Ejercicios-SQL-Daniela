@@ -1,0 +1,9 @@
+# Ignorar bases de datos y carpetas de datos
+**/data/
+**/data/*
+*.db
+*.sqlite
+*.sqlite3
+
+# Entornos y configuración de editor
+.vscode/
